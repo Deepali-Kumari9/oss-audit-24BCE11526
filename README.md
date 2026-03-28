@@ -43,11 +43,11 @@ Open Linux terminal (or Git Bash if using Windows).
 ### Step 2: Give Permission to Scripts
 Run the following commands:
 
-chmod +x script1.sh  
-chmod +x script2.sh  
-chmod +x script3.sh  
-chmod +x script4.sh  
-chmod +x script5.sh  
+chmod +x script1.sh
+chmod +x script2.sh
+chmod +x script3.sh
+chmod +x script4.sh
+chmod +x script5.sh
 
 ---
 
@@ -61,7 +61,8 @@ Run each script as follows:
 
 ./script3.sh  
 
-./script4.sh testlog.txt  
+./script4.sh testlog.txt
+(Note: testlog.txt is a sample file created for testing the script)
 
 ./script5.sh  
 
@@ -78,6 +79,6 @@ Run each script as follows:
 ---
 
 ## Final Note
-Through this project, I understood how Git works and how Linux commands can be used in scripting. The scripts helped me learn practical concepts like loops, conditions, and file handling in a simple way. This project helped me understand Git and Linux commands practically.
+Through this project, I understood how Git works and how Linux commands can be used in scripting. The scripts helped me learn practical concepts like loops, conditions, and file handling in a simple way. This project helped me understand Git and Linux commands in a practical way.
 
 ---
