@@ -79,5 +79,5 @@ Run each script as follows:
 
 ## Final Note
 Through this project, I understood how Git works and how Linux commands can be used in scripting. The scripts helped me learn practical concepts like loops, conditions, and file handling in a simple way.
-
+This project helped me understand Git and Linux commands practically.
 ---
